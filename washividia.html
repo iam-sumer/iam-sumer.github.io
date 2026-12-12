@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WashiVidia — Offline Android Media Browser, Downloader &amp; Cinema by Remus Studio</title>
+  <meta name="description" content="Download WashiVidia for Android 10+. Ad-free Rem-Browser with 3-mode Ad-Shield, crash-safe HD video &amp; 320kbps MP3 saver, and gesture-powered offline cinema by Remus Studio." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://YOUR-SITE-URL/washividia.html" />
+
+  <!-- Open Graph & Social Sharing -->
+  <meta property="og:title" content="WashiVidia — Browse Ad-Free. Save Anything. Watch Offline." />
+  <meta property="og:description" content="100% on-device Android media browser, 3-tier downloader, and gesture offline cinema studio by Remus Studio. 0/63 VirusTotal clean, zero ads, zero tracking." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://YOUR-SITE-URL/washividia.html" />
+  <meta property="og:image" content="https://YOUR-SITE-URL/images/wv/wv-dash.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="WashiVidia — Offline Android Media Browser &amp; Cinema" />
+  <meta name="twitter:description" content="Ad-free Android browser, crash-safe HD &amp; 320kbps MP3 saver, and built-in offline cinema player by Remus Studio." />
+  <meta name="twitter:image" content="https://YOUR-SITE-URL/images/wv/wv-dash.jpg" />
+
+  <!-- Google Rich Results: SoftwareApplication Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "WashiVidia",
+    "operatingSystem": "Android 10+",
+    "applicationCategory": "MultimediaApplication",
+    "softwareVersion": "1.0.0",
+    "description": "100% on-device Android media browser, 3-mode Ad-Shield, crash-safe HD video and 320kbps MP3 downloader, and built-in gesture offline cinema studio.",
+    "screenshot": "https://YOUR-SITE-URL/images/wv/wv-light/wv-front.jpg",
+    "author": {
+      "@type": "Organization",
+      "name": "Remus Studio",
+      "url": "https://github.com/Remus715/RemusStudio"
+    },
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "downloadUrl": "https://github.com/Remus715/RemusStudio/releases"
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/washividia.css" />
+</head>
+<body>
+  <div class="scroll-ink" id="scrollInk" aria-hidden="true"></div>
+  <div class="ambient-light" aria-hidden="true">
+    <span class="orb orb-emerald"></span>
+    <span class="orb orb-indigo"></span>
+  </div>
+
+  <!-- =========================================================
+       HEADER
+       ========================================================= -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <div class="brand-cluster">
+        <a href="index.html" class="back-pill" aria-label="Back to Portfolio Home">
+          <span aria-hidden="true">←</span> Home
+        </a>
+        <a href="#top" class="brand" aria-label="WashiVidia by Remus Studio">
+          <span class="brand-mark">W</span>
+          <span class="brand-name">WashiVidia</span>
+        </a>
+      </div>
+
+      <nav class="nav-links" id="navLinks" aria-label="WashiVidia Sections">
+        <span class="nav-dot" id="navDot" aria-hidden="true"></span>
+        <a href="#tour">7 Screens</a>
+        <a href="#cinema">Gesture Cinema</a>
+        <a href="#engine">Engine Lab</a>
+        <a href="#security">Privacy Vault</a>
+      </nav>
+
+      <div class="header-right">
+        <span class="live-place">Ajmer <span id="istTime"></span></span>
+        <a href="https://github.com/Remus715/RemusStudio/tree/main/WashiVidia-The-Ultimate-Media-Downloader" target="_blank" rel="noopener noreferrer" class="icon-btn" aria-label="WashiVidia on GitHub" title="Source &amp; Releases on GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55v-1.94c-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.16 1.18a10.9 10.9 0 0 1 5.76 0c2.19-1.49 3.16-1.18 3.16-1.18.62 1.59.23 2.76.11 3.05.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.66.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/>
+          </svg>
+        </a>
+        <a href="https://github.com/Remus715/RemusStudio/releases" target="_blank" rel="noopener noreferrer" class="btn-talk">Download APK</a>
+        <button type="button" class="menu-btn" id="menuBtn" aria-label="Menu" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-sheet" id="mobileSheet">
+      <a href="index.html">← Portfolio Home</a>
+      <a href="#tour">7-Screen Interactive Tour</a>
+      <a href="#cinema">Playable Gesture Cinema</a>
+      <a href="#engine">Ad-Shield &amp; Boost Mode Lab</a>
+      <a href="#security">0/63 Privacy Vault</a>
+      <a href="https://github.com/Remus715/RemusStudio/releases/download/washividia-v1.0.0/WashiVidia-v1.0.0-arm64.apk" target="_blank" rel="noopener noreferrer" class="sheet-cta">Download Free APK →</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- =========================================================
+         HERO — LEVITATING 3D PRODUCT LAUNCH STAGE
+         ========================================================= -->
+    <section class="wv-hero" id="top">
+      <div class="container hero-grid">
+        <div class="hero-copy fade-rise" style="--d: 40ms;">
+          <div class="release-pill">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>REMUS STUDIO · v1.0.0 · ANDROID 10+</span>
+          </div>
+
+          <h1 class="wv-hero-title">
+            Browse ad-free.<br />
+            Save anything.<br />
+            <span class="title-emerald">Watch offline.</span>
+          </h1>
+
+          <p class="wv-hero-lead">
+            One calm, zero-tracking Android app replacing sketchy web downloaders and bloated players—built
+            from scratch with an ad-free browser, 3-tier resilient engine, and gesture cinema player.
+          </p>
+
+          <div class="hero-actions">
+            <a href="https://github.com/Remus715/RemusStudio/releases/download/washividia-v1.0.0/WashiVidia-v1.0.0-arm64.apk" target="_blank" rel="noopener noreferrer" class="btn-solid btn-emerald magnetic">
+              <span>Download Free APK</span>
+              <span class="arrow-wrap" aria-hidden="true">
+                <svg class="a-out" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+                <svg class="a-in" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+              </span>
+            </a>
+            <a href="#cinema" class="link-editorial">Try gesture cinema <span>↓</span></a>
+          </div>
+
+          <dl class="hero-metrics">
+            <div>
+              <dt>0 / 63</dt>
+              <dd>VirusTotal Clean</dd>
+            </div>
+            <div>
+              <dt>100%</dt>
+              <dd>On-Device Engine</dd>
+            </div>
+            <div>
+              <dt>320k + HD</dt>
+              <dd>Audio &amp; Video</dd>
+            </div>
+            <div>
+              <dt>Zero</dt>
+              <dd>Ads or Accounts</dd>
+            </div>
+          </dl>
+        </div>
+
+        <!-- Right: Sculpted Dark-Glass 3D Floating Trio Stage -->
+        <div class="hero-stage fade-rise" id="heroStage" style="--d: 140ms; --rx: 0deg; --ry: 0deg;">
+          <div class="hero-stage-glow" aria-hidden="true"></div>
+
+          <!-- Flanking Back Phones -->
+          <figure class="float-phone fp-left" aria-hidden="true">
+            <img src="images/wv/wv-light/wv-splash.jpg" alt="" width="1080" height="2108" loading="eager" />
+          </figure>
+          <figure class="float-phone fp-right" aria-hidden="true">
+            <img src="images/wv/wv-light/wv-library.jpg" alt="" width="1080" height="2108" loading="eager" />
+          </figure>
+
+          <!-- Center Interactive 3D Hero Phone -->
+          <figure class="float-phone fp-main" id="heroMainPhone">
+            <div class="phone-sheen" aria-hidden="true"></div>
+            <img
+              src="images/wv/wv-light/wv-front.jpg"
+              alt="WashiVidia Android Home Screen"
+              width="1080"
+              height="2108"
+              loading="eager"
+              class="zoomable"
+              data-caption="WashiVidia — Home Screen with Eagle Core &amp; 1-Tap Direct Extract"
+            />
+          </figure>
+
+          <!-- Orbiting Micro Telemetry Badges -->
+          <div class="hero-chip hc-top">
+            <i aria-hidden="true"></i>
+            <span>Ad-Shield: <b>Smart Active</b></span>
+          </div>
+          <div class="hero-chip hc-bot">
+            <i aria-hidden="true"></i>
+            <span>Zero Cloud · <b>Local Only</b></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 01 — SCROLL-DRIVEN 7-SCREEN STICKY HARDWARE TOUR
+         ========================================================= -->
+    <section class="tour-section" id="tour">
+      <div class="container">
+        <div class="sec-head reveal">
+          <div>
+            <div class="section-eyebrow">
+              <span>01 · INTERACTIVE APP WALKTHROUGH</span>
+              <i>·</i>
+              <span>All 7 Real Android Screens</span>
+            </div>
+            <h2 class="sec-title">Every screen, designed for calm speed.</h2>
+            <p class="sec-lead">
+              Scroll through the chapters below—the device morphs smoothly across all 7 real production screens.
+              Tap any screen to inspect it full-size.
+            </p>
+          </div>
+
+          <!-- Quick Screen Dots -->
+          <div class="tour-quick-bar" id="tourDots" role="tablist" aria-label="Jump to WashiVidia screen">
+            <button type="button" class="tour-dot active" data-tidx="0">01</button>
+            <button type="button" class="tour-dot" data-tidx="1">02</button>
+            <button type="button" class="tour-dot" data-tidx="2">03</button>
+            <button type="button" class="tour-dot" data-tidx="3">04</button>
+            <button type="button" class="tour-dot" data-tidx="4">05</button>
+            <button type="button" class="tour-dot" data-tidx="5">06</button>
+            <button type="button" class="tour-dot" data-tidx="6">07</button>
+          </div>
+        </div>
+
+        <div class="tour-grid">
+          <!-- LEFT: Sticky Sculpted Dark Hardware Showcase -->
+          <div class="tour-sticky-col">
+            <div class="tour-stage">
+              <div class="tour-stage-top">
+                <span class="tour-idx-pill" id="tourIndex">SCREEN 01 / 07</span>
+                <div class="tour-nav-btns">
+                  <button type="button" class="t-arr" id="tourPrev" aria-label="Previous screen">←</button>
+                  <button type="button" class="t-arr" id="tourNext" aria-label="Next screen">→</button>
+                  <button type="button" class="t-zoom" id="tourZoomBtn">Zoom ↗</button>
+                </div>
+              </div>
+
+              <div class="tour-phone-wrap">
+                <figure class="tour-phone" id="tourPhoneFrame">
+                  <img
+                    id="tourPhoneImg"
+                    src="images/wv/wv-light/wv-splash.jpg"
+                    alt="WashiVidia Launch Splash"
+                    width="1080"
+                    height="2108"
+                    loading="lazy"
+                    class="zoomable"
+                    data-caption="01 · Eagle Core Launch — Clean zero-ad cold boot"
+                  />
+                </figure>
+              </div>
+
+              <div class="tour-stage-foot">
+                <div class="tour-progress-track" aria-hidden="true">
+                  <div class="tour-progress-fill" id="tourProgressFill"></div>
+                </div>
+                <span class="tour-cap" id="tourCap">Eagle Core Launch · Zero-Ad Boot</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- RIGHT: 7 Scroll-Synced Story Chapters -->
+          <div class="tour-chapters" id="tourSteps">
+            <article class="tour-step active" data-tidx="0"
+              data-src="images/wv/wv-light/wv-splash.jpg"
+              data-cap="Eagle Core Launch · Zero-Ad Boot">
+              <span class="step-num">01 · LAUNCH</span>
+              <h3>Instant Cold Boot, Zero Splash Ads</h3>
+              <p>Opens directly into your local workspace with zero login walls, zero promo pop-ups, and zero background trackers.</p>
+            </article>
+
+            <article class="tour-step" data-tidx="1"
+              data-src="images/wv/wv-light/wv-front.jpg"
+              data-cap="Home Hub · Paste Link or Browse Ad-Free">
+              <span class="step-num">02 · HOME HUB</span>
+              <h3>1-Tap Direct Extract &amp; Rem-Browser</h3>
+              <p>Paste any URL for instant HD video, playlist, or 320 kbps MP3 capture—or launch the ad-free Rem-Browser with custom bookmarks.</p>
+            </article>
+
+            <article class="tour-step" data-tidx="2"
+              data-src="images/wv/wv-light/wv-library.jpg"
+              data-cap="Live Queue &amp; Built-In Media Library">
+              <span class="step-num">03 · QUEUE &amp; CINEMA</span>
+              <h3>Live Parallel Queue &amp; Offline Playback</h3>
+              <p>Track active downloads in real time, pause or resume cleanly, and launch the built-in gesture cinema or screen-off audio player.</p>
+            </article>
+
+            <article class="tour-step" data-tidx="3"
+              data-src="images/wv/wv-light/wv-files.jpg"
+              data-cap="Private Files Vault · Auto Gallery Sync">
+              <span class="step-num">04 · FILES VAULT</span>
+              <h3>Offline Vault with Auto Gallery Sync</h3>
+              <p>Search, sort, and play saved videos or MP3s from a clean private manager—automatically visible in your phone's native gallery.</p>
+            </article>
+
+            <article class="tour-step" data-tidx="4"
+              data-src="images/wv/wv-light/wv-setting-general.jpg"
+              data-cap="General Settings · Quality &amp; Storage Control">
+              <span class="step-num">05 · GENERAL CONTROLS</span>
+              <h3>Tailored Defaults &amp; Native Android Hooks</h3>
+              <p>Set preferred video/audio defaults, storage folders, haptic feedback, and register WashiVidia as your Android Default Browser &amp; Share Target.</p>
+            </article>
+
+            <article class="tour-step" data-tidx="5"
+              data-src="images/wv/wv-light/wv-setting-access.jpg"
+              data-cap="Ad-Shield &amp; Privacy Access Controls">
+              <span class="step-num">06 · AD-SHIELD &amp; PRIVACY</span>
+              <h3>3-Mode Ad-Shield &amp; Domain Isolation</h3>
+              <p>Switch Smart, Compat, or Strict privacy shielding on the fly, keep site sessions domain-scoped, and wipe cookies or history in one tap.</p>
+            </article>
+
+            <article class="tour-step" data-tidx="6"
+              data-src="images/wv/wv-light/wv-setting-advanced.jpg"
+              data-cap="Advanced Engine · Boost Mode &amp; 1-Tap Self-Repair">
+              <span class="step-num">07 · ADVANCED ENGINE</span>
+              <h3>Boost Mode &amp; 1-Tap OTA Engine Repair</h3>
+              <p>Flip 2-Slot Turbo or 4-Slot Balanced live, enable auto-deleting diagnostics, and update the underlying extraction engine without reinstalling the APK.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 02 — PLAYABLE GESTURE CINEMA PLAYGROUND (#cinema)
+         ========================================================= -->
+    <section class="cinema-section" id="cinema">
+      <div class="container">
+        <div class="sec-head reveal">
+          <div>
+            <div class="section-eyebrow ey-indigo">
+              <span>02 · TRY IT RIGHT HERE</span>
+              <i>·</i>
+              <span>Built-In Gesture Cinema &amp; Background Audio</span>
+            </div>
+            <h2 class="sec-title">Feel the player before you install.</h2>
+            <p class="sec-lead">
+              No second video player required. Interact directly with the cinema screen below—<strong>press &amp; hold</strong>
+              for 2× speed, <strong>double-click left or right</strong> to skip ±10s, scale subtitles, or lock the screen for background audio.
+            </p>
+          </div>
+        </div>
+
+        <div class="cinema-playground reveal">
+          <!-- Interactive Video/Audio Canvas -->
+          <div class="cinema-screen" id="cinemaBox" data-sub-size="m" data-locked="false">
+            <div class="cinema-scene-bg" aria-hidden="true">
+              <span class="scene-orb so-1"></span>
+              <span class="scene-orb so-2"></span>
+              <span class="scene-grid"></span>
+            </div>
+
+            <!-- Top HUD -->
+            <div class="cinema-hud-top">
+              <span class="hud-title">Remus_Midnight_Cut_1080p.mp4 · Local</span>
+              <span class="hud-speed" id="cinemaSpeedHud">2.0× SPEED »</span>
+            </div>
+
+            <!-- Double-Tap Skip Ripples -->
+            <div class="skip-ripple sr-left" id="cinemaRippleL" aria-hidden="true">« -10s</div>
+            <div class="skip-ripple sr-right" id="cinemaRippleR" aria-hidden="true">+10s »</div>
+
+            <!-- Center Interactive Hint & Animated Equalizer -->
+            <div class="cinema-center-visual" aria-hidden="true">
+              <div class="cinema-wave" id="cinemaWave"></div>
+              <span class="cinema-center-cue">Hold anywhere for 2× · Double-tap sides for ±10s</span>
+            </div>
+
+            <!-- Live Resizable Subtitles -->
+            <div class="cinema-sub-wrap">
+              <span class="cinema-sub" id="cinemaSub">"100% offline playback — smooth gestures, zero buffering."</span>
+            </div>
+
+            <!-- Screen-Off Lock Mode Overlay (Background Audio Proof) -->
+            <div class="lock-overlay" id="cinemaLockOverlay" aria-hidden="true">
+              <span class="lock-clock" id="lockClock">11:42</span>
+              <div class="lock-player-card">
+                <div class="lock-dot"></div>
+                <div>
+                  <strong>Playing in Background (Screen Off)</strong>
+                  <span>320 kbps Audio Stream · Zero Battery Bloat</span>
+                </div>
+                <span class="lock-eq"><i></i><i></i><i></i></span>
+              </div>
+              <span class="lock-hint">Click "Wake Screen" below to return to Cinema</span>
+            </div>
+
+            <!-- Bottom Scrubber Bar -->
+            <div class="cinema-hud-bot">
+              <button type="button" class="c-play-btn" id="cinemaPlayBtn" aria-label="Play or pause demo">II</button>
+              <div class="c-scrub-track" id="cinemaScrubTrack">
+                <div class="c-scrub-fill" id="cinemaBarFill"></div>
+              </div>
+              <span class="c-time" id="cinemaTime">01:14 / 04:20</span>
+            </div>
+          </div>
+
+          <!-- Tactile Control Deck Underneath -->
+          <div class="cinema-deck">
+            <div class="deck-group">
+              <span class="deck-label">Subtitles</span>
+              <div class="deck-pills" id="cinemaSubBtns" role="tablist" aria-label="Subtitle size">
+                <button type="button" class="c-sub-btn" data-sub="off">Off</button>
+                <button type="button" class="c-sub-btn" data-sub="s">S</button>
+                <button type="button" class="c-sub-btn active" data-sub="m">M</button>
+                <button type="button" class="c-sub-btn" data-sub="l">L</button>
+              </div>
+            </div>
+
+            <div class="deck-gestures">
+              <span><b>Hold</b> 2.0× Speed</span>
+              <span><b>2× Click Left</b> -10s</span>
+              <span><b>2× Click Right</b> +10s</span>
+            </div>
+
+            <button type="button" class="c-lock-btn" id="cinemaLockBtn">
+              <span aria-hidden="true">☾</span> Test Screen-Off Audio
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 03 — ENGINE LAB: AD-SHIELD + BOOST MODE (#engine)
+         ========================================================= -->
+    <section class="lab-section" id="engine">
+      <div class="container">
+        <div class="sec-head reveal">
+          <div>
+            <div class="section-eyebrow">
+              <span>03 · UNDER THE HOOD</span>
+              <i>·</i>
+              <span>Rem-Browser Ad-Shield · 3-Tier Engine · Boost Mode</span>
+            </div>
+            <h2 class="sec-title">Engineered for hostile sites &amp; flaky networks.</h2>
+            <p class="sec-lead">
+              Test both systems live—switch Ad-Shield strictness on the left, and flip Boost Mode concurrency or
+              drop the connection mid-download on the right.
+            </p>
+          </div>
+        </div>
+
+        <div class="lab-grid reveal">
+          <!-- LAB A: INTERACTIVE 3-MODE AD-SHIELD SANDBOX -->
+          <article class="lab-card lab-shield" id="shieldLab" data-smode="smart">
+            <div class="lab-top">
+              <div>
+                <span class="lab-kicker">REM-BROWSER · AD-SHIELD</span>
+                <h3>3-Mode Color-Coded Protection</h3>
+              </div>
+              <span class="shield-counter" id="shieldCount">142 blocked</span>
+            </div>
+
+            <div class="shield-switcher" id="shieldModeBtns" role="tablist" aria-label="Choose Ad-Shield mode">
+              <button type="button" class="sl-mode-btn active" role="tab" aria-selected="true" data-smode="smart"><i></i>Smart</button>
+              <button type="button" class="sl-mode-btn" role="tab" aria-selected="false" data-smode="compat"><i></i>Compat</button>
+              <button type="button" class="sl-mode-btn" role="tab" aria-selected="false" data-smode="strict"><i></i>Strict</button>
+            </div>
+
+            <p class="lab-desc" id="shieldStatusText">
+              <strong>Smart (Green):</strong> Everyday ad-free browsing—strips pop-ups and redirect traps while watching quietly for stalled pages.
+            </p>
+
+            <!-- Live Shield Matrix -->
+            <div class="shield-matrix">
+              <div class="sm-row"><span>Pop-Up &amp; Redirect Traps</span><b id="smPop">Blocked ✓</b></div>
+              <div class="sm-row"><span>Ad &amp; Tracker Networks</span><b id="smTrk">Filtered ✓</b></div>
+              <div class="sm-row"><span>Countdown Gateways</span><b id="smGate">Smart Pass</b></div>
+              <div class="sm-row"><span>Session Cookies</span><b>Domain-Scoped</b></div>
+            </div>
+
+            <!-- Interactive 7s Auto-Pause Stall Prompt -->
+            <div class="stall-bar">
+              <button type="button" class="lab-mini-btn" id="shieldStallBtn">Simulate Stalled Site (7s Hint)</button>
+              <div class="stall-toast" id="shieldToast" aria-live="polite">
+                <span>Site waiting for verification?</span>
+                <button type="button" id="shieldToastPause">Pause 1-Tap</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- LAB B: BOOST MODE CONCURRENCY & CRASH-SAFE RESUME -->
+          <article class="lab-card lab-boost" id="boostLab">
+            <div class="lab-top">
+              <div>
+                <span class="lab-kicker">CONCURRENCY &amp; RECOVERY</span>
+                <h3>Live Boost Mode &amp; Crash-Safe Resume</h3>
+              </div>
+              <span class="boost-badge" id="boostStateBadge">● 2-Slot Turbo</span>
+            </div>
+
+            <div class="boost-controls">
+              <div class="boost-switch" id="boostToggle" role="tablist" aria-label="Switch Boost Mode">
+                <button type="button" class="bt-btn active" role="tab" aria-selected="true" data-bmode="turbo">2-Slot Turbo</button>
+                <button type="button" class="bt-btn" role="tab" aria-selected="false" data-bmode="balanced">4-Slot Balanced</button>
+              </div>
+
+              <button type="button" class="drop-btn" id="boostDropBtn">⚡ Drop Network</button>
+            </div>
+
+            <!-- Live 4-Item Download Queue -->
+            <div class="queue-list" id="boostQueue">
+              <div class="q-item" data-qi="0">
+                <div class="q-row"><strong>4K_Mountain_Doc.mp4</strong><span class="q-pct">48%</span></div>
+                <div class="q-bar"><i style="width: 48%;"></i></div>
+                <span class="q-meta">Tier 1 · Direct Stream · Active Slot 1</span>
+              </div>
+
+              <div class="q-item" data-qi="1">
+                <div class="q-row"><strong>Acoustic_Session_320k.mp3</strong><span class="q-pct">72%</span></div>
+                <div class="q-bar"><i style="width: 72%;"></i></div>
+                <span class="q-meta">Tier 2 · TLS Impersonation · Active Slot 2</span>
+              </div>
+
+              <div class="q-item is-queued" data-qi="2">
+                <div class="q-row"><strong>Course_Playlist_Ep04.mp4</strong><span class="q-pct">18%</span></div>
+                <div class="q-bar"><i style="width: 18%;"></i></div>
+                <span class="q-meta">Queued · Waiting for free slot</span>
+              </div>
+
+              <div class="q-item is-queued" data-qi="3">
+                <div class="q-row"><strong>Live_HLS_Archive.mp4</strong><span class="q-pct">9%</span></div>
+                <div class="q-bar"><i style="width: 9%;"></i></div>
+                <span class="q-meta">Tier 3 · On-Device Remux · Queued</span>
+              </div>
+            </div>
+
+            <p class="boost-foot-note">
+              Flip Boost Mode live without restarting downloads—and even if your connection drops, WashiVidia resumes from the exact saved byte.
+            </p>
+          </article>
+        </div>
+
+        <!-- Compact 3-Tier Extraction Fallback Strip -->
+        <div class="tier-strip reveal">
+          <div class="tier-item">
+            <span class="tier-num">TIER 01</span>
+            <strong>Fast Direct Capture</strong>
+            <span>Instant metadata &amp; multi-format streams right from the pasted link.</span>
+          </div>
+          <div class="tier-item">
+            <span class="tier-num">TIER 02</span>
+            <strong>Browser Sniffer &amp; TLS Relay</strong>
+            <span>Catches embedded streams &amp; bypasses aggressive 403 blocks cleanly on-device.</span>
+          </div>
+          <div class="tier-item">
+            <span class="tier-num">TIER 03</span>
+            <strong>Local Audio/Video Remux</strong>
+            <span>Merges split HD video and 320 kbps audio directly on your phone—zero servers.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 04 — 0/63 PRIVACY VAULT & EAGLE CORE (#security)
+         ========================================================= -->
+    <section class="security-section" id="security">
+      <div class="container">
+        <div class="sec-head reveal">
+          <div>
+            <div class="section-eyebrow">
+              <span>04 · VERIFIED TRUST &amp; PRIVACY</span>
+              <i>·</i>
+              <span>Zero Telemetry · Offline Threat Guard</span>
+            </div>
+            <h2 class="sec-title">Zero servers. Zero ads. 0/63 clean.</h2>
+            <p class="sec-lead">
+              Every URL you visit, every file you save, and every threat check stays strictly on your Android device.
+            </p>
+          </div>
+        </div>
+
+        <div class="sec-grid reveal">
+          <!-- Left: Interactive 63-Engine VirusTotal Verification Card -->
+          <div class="vt-card">
+            <div class="vt-head">
+              <div>
+                <span class="vt-kicker">VIRUSTOTAL APK VERIFICATION</span>
+                <strong class="vt-score"><span id="vtCount">0</span> / 63 <em>Threats Detected</em></strong>
+              </div>
+              <button type="button" class="vt-run-btn" id="vtRunBtn">↻ Run Scan Sweep</button>
+            </div>
+
+            <div class="vt-bar-track" aria-hidden="true"><div class="vt-bar-fill" id="vtBar"></div></div>
+
+            <!-- 63 Live Engine Indicator Dots -->
+            <div class="vt-matrix" id="vtGrid" aria-hidden="true"></div>
+
+            <div class="vt-foot">
+              <span id="vtStatus">● 63/63 security vendors reported WashiVidia APK clean</span>
+              <a href="https://github.com/Remus715/RemusStudio/tree/main/WashiVidia-The-Ultimate-Media-Downloader" target="_blank" rel="noopener noreferrer">Inspect on GitHub ↗</a>
+            </div>
+          </div>
+
+          <!-- Right: Eagle Core Dashboard Banner + 4 Privacy Guarantees -->
+          <div class="vault-right">
+            <figure class="dash-showcase">
+              <img
+                src="images/wv/wv-dash.jpg"
+                alt="WashiVidia Eagle Core Dashboard"
+                width="1080"
+                height="560"
+                loading="lazy"
+                class="zoomable"
+                data-caption="WashiVidia — Eagle Core Dashboard · Remus Studio"
+              />
+              <button type="button" class="dash-zoom" id="dashZoomBtn">Zoom ↗</button>
+            </figure>
+
+            <div class="vault-grid">
+              <div class="v-item">
+                <strong>Offline Threat Guard</strong>
+                <span>Inspects downloaded files for fake APKs &amp; Zip-Bombs before saving.</span>
+              </div>
+              <div class="v-item">
+                <strong>Domain-Scoped Sessions</strong>
+                <span>Keeps login cookies isolated per domain—never leaked across sites.</span>
+              </div>
+              <div class="v-item">
+                <strong>1-Tap Data Wipe</strong>
+                <span>Clear cookies, browser sessions, and activity logs in a single tap.</span>
+              </div>
+              <div class="v-item">
+                <strong>1-Tap OTA Self-Repair</strong>
+                <span>Updates extractors &amp; SSL certificates in-app without reinstalling.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 05 — INSTALL & DOWNLOAD CTA
+         ========================================================= -->
+    <section class="download-section" id="download">
+      <div class="container">
+        <div class="download-card reveal">
+          <div class="dl-glow" aria-hidden="true"></div>
+          <div class="dl-grid">
+            <div>
+              <span class="dl-kicker">FREE &amp; OPEN SOURCE · ANDROID 10+</span>
+              <h2>Ready for a calmer media app?</h2>
+              <p>Grab the latest signed WashiVidia APK directly from GitHub Releases—zero subscriptions, zero ads, forever yours.</p>
+              <div class="dl-actions">
+                <a href="https://github.com/Remus715/RemusStudio/releases/download/washividia-v1.0.0/WashiVidia-v1.0.0-arm64.apk" target="_blank" rel="noopener noreferrer" class="btn-light-solid magnetic">
+                  <span>Download Latest APK</span>
+                  <span class="arrow-wrap" aria-hidden="true">
+                    <svg class="a-out" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+                    <svg class="a-in" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+                  </span>
+                </a>
+                <a href="voicecraft.html" class="btn-dark-ghost">Next: Remus VoiceCraft →</a>
+              </div>
+            </div>
+
+            <ol class="install-steps">
+              <li><span>01</span><div><strong>Download APK</strong><small>Get the latest release from GitHub</small></div></li>
+              <li><span>02</span><div><strong>Tap to Install</strong><small>Verified 0/63 clean · Android 10+</small></div></li>
+              <li><span>03</span><div><strong>Browse or Share</strong><small>Paste links, share from any app, or set Default Browser</small></div></li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       FOOTER
+       ========================================================= -->
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <span>© 2026 Sumer Singh · Remus Studio · WashiVidia</span>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="salesforce.html">Salesforce Career</a>
+        <a href="voicecraft.html">VoiceCraft</a>
+        <a href="college.html">College Archive</a>
+      </div>
+      <button type="button" class="back-top-btn" id="backToTop">Back to top ↑</button>
+    </div>
+  </footer>
+
+  <!-- Fullscreen Lightbox -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="lightbox-bg" id="lightboxBg"></div>
+    <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close preview">✕</button>
+    <div class="lightbox-inner">
+      <img id="lightboxImg" src="" alt="" />
+      <p id="lightboxCap"></p>
+    </div>
+  </div>
+
+  <script src="js/washividia.js"></script>
+</body>
+</html>

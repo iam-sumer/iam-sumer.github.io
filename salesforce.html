@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Salesforce &amp; Agentforce Career Dossier — Sumer Singh</title>
+  <meta name="description" content="Sumer Singh's enterprise Salesforce, Agentforce AI, LWC, Experience Cloud, Slack &amp; MCP engineering dossier — 150+ custom builds across 10+ industries." />
+  <meta name="robots" content="index, follow" />
+
+  <meta property="og:title" content="Salesforce &amp; Agentforce Career Dossier — Sumer Singh" />
+  <meta property="og:description" content="Real org builds, live visitor radar LWC, autonomous email-to-quote Agentforce pipelines, and Slack × Salesforce bridges." />
+  <meta property="og:type" content="website" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/salesforce.css" />
+</head>
+<body>
+  <div class="scroll-ink" id="scrollInk" aria-hidden="true"></div>
+  <div class="ambient-light" aria-hidden="true">
+    <span class="orb orb-indigo"></span>
+    <span class="orb orb-emerald"></span>
+  </div>
+
+  <!-- =========================================================
+       HEADER
+       ========================================================= -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <div class="brand-cluster">
+        <a href="index.html" class="back-pill" aria-label="Back to Portfolio Home">
+          <span aria-hidden="true">←</span> Home
+        </a>
+        <a href="index.html" class="brand" aria-label="Sumer Singh">
+          <span class="brand-mark">S</span>
+          <span class="brand-name">Sumer Singh</span>
+        </a>
+      </div>
+
+      <nav class="nav-links" id="navLinks" aria-label="Dossier Sections">
+        <span class="nav-dot" id="navDot" aria-hidden="true"></span>
+        <a href="#live-radar">Live Radar</a>
+        <a href="#quote-engine">Quote AI</a>
+        <a href="#slack-bridge">Slack &amp; MCP</a>
+        <a href="#industry-matrix">Industries &amp; Ops</a>
+      </nav>
+
+      <div class="header-right">
+        <span class="live-place">Ajmer <span id="istTime"></span></span>
+        <a href="https://github.com/Remus715" target="_blank" rel="noopener noreferrer" class="icon-btn" aria-label="GitHub" title="GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55v-1.94c-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.16 1.18a10.9 10.9 0 0 1 5.76 0c2.19-1.49 3.16-1.18 3.16-1.18.62 1.59.23 2.76.11 3.05.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.66.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/>
+          </svg>
+        </a>
+        <a href="mailto:sumersingh71531@gmail.com" class="btn-talk">Say Hello</a>
+        <button type="button" class="menu-btn" id="menuBtn" aria-label="Menu" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-sheet" id="mobileSheet">
+      <a href="index.html">← Portfolio Home</a>
+      <a href="#live-radar">Live Visitor Radar &amp; Portal</a>
+      <a href="#quote-engine">Email-to-Quote Simulator</a>
+      <a href="#slack-bridge">Slack × Salesforce &amp; MCP</a>
+      <a href="#industry-matrix">Industries &amp; Deployments</a>
+      <a href="mailto:sumersingh71531@gmail.com" class="sheet-cta">Say Hello →</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- =========================================================
+         HERO — ENTERPRISE CAREER DOSSIER MASTHEAD
+         ========================================================= -->
+    <section class="dossier-hero" id="top">
+      <div class="container hero-grid">
+        <div class="hero-copy fade-rise" style="--d: 40ms;">
+          <div class="section-eyebrow">
+            <span>ENTERPRISE CAREER DOSSIER</span>
+            <i>·</i>
+            <span>iBirds Software Services · 2025 — Present</span>
+          </div>
+
+          <h1 class="dossier-title">
+            Salesforce, Agentforce &amp;<br />
+            <span class="title-muted">real production systems.</span>
+          </h1>
+
+          <p class="dossier-lead">
+            1.5+ years architecting multi-cloud CRM solutions, autonomous AI agents, visual LWCs, and
+            cross-platform Python/Slack tools—built under tight deadlines and trusted in live client demos.
+          </p>
+
+          <div class="platform-strip" aria-label="Enterprise Platforms">
+            <span class="plat-chip"><img src="images/sf/sf-logo.png" alt="Salesforce" />Salesforce</span>
+            <span class="plat-chip plat-dark"><img src="images/sf/af-logo.png" alt="Agentforce" /></span>
+            <span class="plat-chip plat-white"><img src="images/sf/slack-logo.png" alt="Slack" /></span>
+          </div>
+
+          <div class="hero-actions">
+            <a href="#live-radar" class="btn-solid magnetic">
+              <span>Inspect Live Org Builds</span>
+              <span class="arrow-wrap" aria-hidden="true">
+                <svg class="a-out" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+                <svg class="a-in" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+              </span>
+            </a>
+            <a href="#quote-engine" class="link-editorial">Try Quote AI simulator <span>↓</span></a>
+          </div>
+        </div>
+
+        <!-- Right: Dark-Obsidian Verified Role Telemetry Card -->
+        <aside class="telemetry-card fade-rise" id="telemetryCard" style="--d: 140ms;">
+          <div class="tele-glow" aria-hidden="true"></div>
+          <div class="tele-head">
+            <span class="tele-badge"><i aria-hidden="true"></i>PRODUCTION TRACK RECORD</span>
+            <span class="tele-nda">NDA-Safe Previews</span>
+          </div>
+
+          <div class="tele-stats">
+            <div class="tele-stat">
+              <strong>150+</strong>
+              <span>Custom PoCs &amp; enterprise builds delivered</span>
+            </div>
+            <div class="tele-stat">
+              <strong>10+</strong>
+              <span>Industry verticals &amp; tailored data models</span>
+            </div>
+            <div class="tele-stat">
+              <strong>&lt;60m</strong>
+              <span>Zero-context production bug rescues</span>
+            </div>
+            <div class="tele-stat">
+              <strong>3×</strong>
+              <span>Parallel client &amp; R&amp;D tracks owned live</span>
+            </div>
+          </div>
+
+          <div class="tele-tags">
+            <span>Employee &amp; Service Agents</span>
+            <span>Omni-Channel &amp; MIAW</span>
+            <span>Prompt Templates</span>
+            <span>LWC · Apex · Flows</span>
+            <span>Change Sets · SF CLI</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 01 — REAL ORG UI SHOWCASE (#live-radar)
+         ========================================================= -->
+    <section class="dossier-section" id="live-radar">
+      <div class="container">
+        <div class="sec-head reveal">
+          <div>
+            <div class="section-eyebrow">
+              <span>01 · REAL ORG SCREENSHOTS</span>
+              <i>·</i>
+              <span>Experience Cloud · LWC · Agentforce</span>
+            </div>
+            <h2 class="sec-title">Live Visitor Radar &amp; Support Portal</h2>
+            <p class="sec-lead">
+              Inspired by Zoho SalesIQ's live view, built natively inside Salesforce—giving teams instant
+              visibility into visitor geolocation, active Agentforce chats, and synced CRM transcripts.
+            </p>
+          </div>
+
+          <div class="sec-pill-note">
+            <span class="live-dot" aria-hidden="true"></span>
+            Helped close a key enterprise client deal on-site
+          </div>
+        </div>
+
+        <!-- Scroll-Scaling Dark Browser Showcase Frame -->
+        <div class="cinema-stage" id="radarStage">
+          <div class="cinema-topbar">
+            <div class="cinema-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+
+            <div class="cinema-switch" id="radarTabs" role="tablist" aria-label="Switch live org screenshot">
+              <button type="button" class="r-tab active" role="tab" aria-selected="true" data-view="radar">
+                01 · Live Visitor Radar LWC
+              </button>
+              <button type="button" class="r-tab" role="tab" aria-selected="false" data-view="portal">
+                02 · Agentforce Support Portal
+              </button>
+            </div>
+
+            <div class="cinema-tools">
+              <button type="button" class="pin-toggle active" id="pinToggleBtn" aria-pressed="true">
+                <i aria-hidden="true"></i> Architecture Pins
+              </button>
+              <button type="button" class="cinema-zoom-btn" id="radarZoomBtn">Expand ↗</button>
+            </div>
+          </div>
+
+          <!-- Real High-Res Org Screenshot + Interactive Architecture Pins -->
+          <div class="cinema-viewport">
+            <img
+              id="radarImg"
+              src="images/sf/agentforce/af-live-tracking-dash.png"
+              alt="Live Visitor Radar Dashboard built inside Salesforce LWC"
+              width="1336"
+              height="563"
+              loading="eager"
+              class="zoomable"
+              data-caption="Live Visitor Radar LWC — Real-time visitor coordinates, session pulse & active Agentforce conversations"
+            />
+
+            <!-- Interactive Overlay Pins (Swap cleanly per active screen) -->
+            <div class="pin-layer" id="radarPinLayer">
+              <button type="button" class="r-pin active" data-pin="0" style="--px: 26%; --py: 46%;" aria-label="Inspect architecture point 1">1</button>
+              <button type="button" class="r-pin" data-pin="1" style="--px: 56%; --py: 54%;" aria-label="Inspect architecture point 2">2</button>
+              <button type="button" class="r-pin" data-pin="2" style="--px: 80%; --py: 38%;" aria-label="Inspect architecture point 3">3</button>
+            </div>
+          </div>
+
+          <!-- Active Pin Inspector + Screen Context Bar -->
+          <div class="cinema-foot">
+            <div class="pin-readout" id="pinReadout">
+              <span class="pin-badge" id="pinNumBadge">PIN 01</span>
+              <div>
+                <strong id="radarPinTitle">Real-Time Visitor Coordinate Feed</strong>
+                <p id="radarPinDesc">Streams active browser sessions and geolocation onto a live Salesforce LWC radar without third-party SaaS licensing.</p>
+              </div>
+            </div>
+
+            <div class="cinema-meta-side">
+              <strong id="radarCaptionTitle">Live Visitor Radar LWC</strong>
+              <span id="radarCaptionDesc">Zoho SalesIQ-inspired live view built natively on Lightning Web Components.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 02 — AUTONOMOUS EMAIL-TO-QUOTE SIMULATOR (#quote-engine)
+         ========================================================= -->
+    <section class="dossier-section section-alt" id="quote-engine">
+      <div class="container">
+        <div class="sec-head reveal">
+          <div>
+            <div class="section-eyebrow ey-emerald">
+              <span>02 · AUTONOMOUS AGENTFORCE PIPELINE</span>
+              <i>·</i>
+              <span>Record-Triggered Flow · Prompt Templates · PDF</span>
+            </div>
+            <h2 class="sec-title">Zero-Touch Email to Quotation PDF</h2>
+            <p class="sec-lead">
+              Select a sample customer inquiry email below and run the autonomous pipeline—watch how
+              Agentforce extracts unstructured specs, creates structured CRM records, and attaches a branded PDF.
+            </p>
+          </div>
+        </div>
+
+        <!-- Split Daylight Inbox -> Dark Execution Engine -->
+        <div class="sim-grid reveal">
+          <!-- LEFT: Incoming Client Email Inbox -->
+          <div class="inbox-panel">
+            <div class="inbox-top">
+              <span class="panel-kicker">INCOMING CUSTOMER EMAIL</span>
+              <div class="rfq-tabs" id="rfqTabs" role="tablist" aria-label="Select sample customer inquiry">
+                <button type="button" class="rfq-tab active" role="tab" aria-selected="true" data-rfq="0">Manufacturing</button>
+                <button type="button" class="rfq-tab" role="tab" aria-selected="false" data-rfq="1">Jewellery</button>
+                <button type="button" class="rfq-tab" role="tab" aria-selected="false" data-rfq="2">Tour Group</button>
+              </div>
+            </div>
+
+            <div class="email-sheet">
+              <div class="email-meta-row">
+                <span>From:</span>
+                <strong id="rfqSender">procurement@apex-industrial.example</strong>
+              </div>
+              <div class="email-meta-row">
+                <span>Subject:</span>
+                <strong id="rfqSubject">Urgent RFQ — Q1 CNC Valves &amp; Gasket Batch</strong>
+              </div>
+
+              <div class="email-body" id="rfqBody">
+                Hi team, we need a formal quotation for 40× Heavy Brass Valves (Series-B) and 120× Thermal Seal Kits delivered to Jaipur by month-end. Full dimensional specs are in the attached PDF.
+              </div>
+
+              <div class="email-attach">
+                <span class="attach-icon" aria-hidden="true">PDF</span>
+                <span id="rfqAttach">cnc_valve_specs_2026.pdf · 418 KB</span>
+              </div>
+            </div>
+
+            <div class="inbox-foot">
+              <button type="button" class="btn-solid btn-emerald magnetic" id="runQuoteBtn">
+                <span id="runQuoteLabel">▶ Run Autonomous Pipeline</span>
+              </button>
+              <span class="inbox-hint">Simulates actual Agentforce flow stages</span>
+            </div>
+          </div>
+
+          <!-- RIGHT: Dark-Obsidian Autonomous Execution Engine -->
+          <div class="engine-panel" id="enginePanel">
+            <!-- 4-Step Live Pipeline Tracker -->
+            <div class="sim-bar-wrap">
+              <div class="sim-track" aria-hidden="true"><div class="sim-progress" id="simProgress"></div></div>
+              <div class="sim-steps">
+                <span class="sim-step is-done" data-s="0">1. Inbound</span>
+                <span class="sim-step is-done" data-s="1">2. Lead</span>
+                <span class="sim-step is-done" data-s="2">3. AI Parse</span>
+                <span class="sim-step is-done" data-s="3">4. Quote PDF</span>
+              </div>
+            </div>
+
+            <!-- Live Generated CRM Record + Line Items -->
+            <div class="crm-out-card">
+              <div class="crm-out-head">
+                <div>
+                  <span class="crm-kicker">SALESFORCE LEAD &amp; QUOTATION RECORD</span>
+                  <strong id="simLeadName">Apex Industrial — Q1 RFQ</strong>
+                </div>
+                <span class="crm-status-pill" id="simLeadStatus">● Quote Ready</span>
+              </div>
+
+              <table class="qli-table" aria-label="Generated Quotation Line Items">
+                <thead>
+                  <tr>
+                    <th>Matched Product</th>
+                    <th>Qty</th>
+                    <th>Subtotal</th>
+                  </tr>
+                </thead>
+                <tbody id="simItemsBody">
+                  <tr><td>Heavy Brass Valve (Series-B)</td><td>40</td><td>₹1,92,000</td></tr>
+                  <tr><td>Thermal Seal Kit (OEM)</td><td>120</td><td>₹54,000</td></tr>
+                </tbody>
+                <tfoot>
+                  <tr>
+                    <td colspan="2">Estimated Quotation Total</td>
+                    <td id="simTotal">₹2,46,000</td>
+                  </tr>
+                </tfoot>
+              </table>
+            </div>
+
+            <!-- Generated PDF Attachment Receipt -->
+            <div class="pdf-receipt" id="pdfReceipt">
+              <div class="pdf-badge" id="simPdfBadge">PDF ✓</div>
+              <div class="pdf-copy">
+                <strong id="simPdfTitle">Quote_ApexIndustrial_2026.pdf</strong>
+                <span id="simPdfSub">Auto-attached under Lead record · Zero manual entry</span>
+              </div>
+              <span class="pdf-time" id="simLatency">1.8s</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 03 — SLACK × SALESFORCE & MCP WORKBENCH (#slack-bridge)
+         ========================================================= -->
+    <section class="dossier-section" id="slack-bridge">
+      <div class="container">
+        <div class="sec-head reveal">
+          <div>
+            <div class="section-eyebrow ey-violet">
+              <span>03 · BEYOND CORE SALESFORCE</span>
+              <i>·</i>
+              <span>Slack API · Python · Claude &amp; Gemini MCP</span>
+            </div>
+            <h2 class="sec-title">Cross-Platform Bridges &amp; MCP Tools</h2>
+            <p class="sec-lead">
+              Stepping outside standard CRM boundaries—connecting Slack channels, Python automation, and
+              MCP servers directly into everyday sales and operations workflows.
+            </p>
+          </div>
+        </div>
+
+        <!-- Interactive 3-Mode Bridge Workbench -->
+        <div class="bridge-stage reveal" id="bridgeStage" data-mode="upload">
+          <div class="bridge-top">
+            <div class="bridge-tabs" id="bridgeTabs" role="tablist" aria-label="Select integration bridge">
+              <button type="button" class="br-tab active" role="tab" aria-selected="true" data-brmode="upload">
+                01 · Any-Channel Shortcut Upload
+              </button>
+              <button type="button" class="br-tab" role="tab" aria-selected="false" data-brmode="pdf">
+                02 · Channel Form → Targeted PDF
+              </button>
+              <button type="button" class="br-tab" role="tab" aria-selected="false" data-brmode="mcp">
+                03 · Claude &amp; Gemini MCP Bridge
+              </button>
+            </div>
+            <span class="bridge-live-tag">Interactive Flow</span>
+          </div>
+
+          <div class="bridge-circuit">
+            <!-- Left Interactive Source Panel -->
+            <div class="br-node br-source">
+              <div class="br-node-head">
+                <span class="br-chip" id="brLeftBadge">SLACK SHORTCUT</span>
+                <strong id="brLeftTitle">Upload File to CRM Record</strong>
+              </div>
+
+              <div class="br-controls">
+                <label class="br-field">
+                  <span id="brField1Label">Select File</span>
+                  <select id="brField1Select" aria-label="Source parameter 1"></select>
+                </label>
+                <label class="br-field">
+                  <span id="brField2Label">Target Salesforce Record</span>
+                  <select id="brField2Select" aria-label="Source parameter 2"></select>
+                </label>
+              </div>
+            </div>
+
+            <!-- Center Trigger & Energy Wire -->
+            <div class="br-mid">
+              <button type="button" class="br-exec-btn" id="brExecBtn">Execute ↗</button>
+              <div class="br-wire" aria-hidden="true"><span class="br-beam" id="brBeam"></span></div>
+              <span class="br-proto" id="brProto">Python · REST</span>
+            </div>
+
+            <!-- Right Live Destination Receipt -->
+            <div class="br-node br-dest" id="brDestNode">
+              <div class="br-dest-top">
+                <img src="images/sf/sf-logo.png" alt="Salesforce" id="brRightLogo" />
+                <span class="br-status" id="brRightStatus">Ready</span>
+              </div>
+              <strong id="brRightTitle">Salesforce ContentVersion</strong>
+              <p class="br-receipt" id="brReceipt">
+                Pick a file and CRM record on the left, then click Execute to see the instant attachment flow.
+              </p>
+            </div>
+          </div>
+
+          <div class="bridge-foot">
+            <p id="brSummary">
+              <strong>Workflow:</strong> Trigger a global shortcut from <em>any</em> Slack channel, choose any file and target Salesforce record, and attach it directly under that record—no tab switching.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 04 — 10+ INDUSTRY MATRIX & OPS LEDGER (#industry-matrix)
+         ========================================================= -->
+    <section class="dossier-section section-alt" id="industry-matrix">
+      <div class="container">
+        <div class="sec-head reveal">
+          <div>
+            <div class="section-eyebrow">
+              <span>04 · BUSINESS ARCHITECTURE &amp; OPERATIONS</span>
+              <i>·</i>
+              <span>150+ Custom Builds · Multi-Cloud</span>
+            </div>
+            <h2 class="sec-title">Learning the business, then modeling the org.</h2>
+            <p class="sec-lead">
+              Before touching code, I map the client's actual workflow and build clean Salesforce data models—using
+              standard platform capabilities first and custom code only where it earns its keep.
+            </p>
+          </div>
+
+          <!-- Compact Filter Tabs -->
+          <div class="ind-filters" id="indFilters" role="tablist" aria-label="Filter industry builds">
+            <button type="button" class="ind-filter active" role="tab" aria-selected="true" data-cat="all">All (8)</button>
+            <button type="button" class="ind-filter" role="tab" aria-selected="false" data-cat="ai">Agentforce AI</button>
+            <button type="button" class="ind-filter" role="tab" aria-selected="false" data-cat="model">Data Models</button>
+            <button type="button" class="ind-filter" role="tab" aria-selected="false" data-cat="lwr">Experience LWR</button>
+          </div>
+        </div>
+
+        <!-- Clean Scannable Industry Grid -->
+        <div class="ind-grid reveal" id="indGrid">
+          <article class="ind-card" data-cats="model ai">
+            <span class="ind-tag">TOUR &amp; TRAVEL</span>
+            <h3>Itinerary &amp; Booking Data Model</h3>
+            <p>Custom package pricing, multi-stop group booking schemas, and automated inquiry triage.</p>
+          </article>
+
+          <article class="ind-card" data-cats="model">
+            <span class="ind-tag">JEWELLERY</span>
+            <h3>Catalog, Weight &amp; Custom Order Ops</h3>
+            <p>SKU-level carat/metal attributes, custom order milestones, and instant invoice/quote generation.</p>
+          </article>
+
+          <article class="ind-card" data-cats="ai model">
+            <span class="ind-tag">MANUFACTURING</span>
+            <h3>RFQ Parsing &amp; B2B Quote Automation</h3>
+            <p>Email-to-Lead ingestion paired with Agentforce spec reading and multi-line Quotation PDFs.</p>
+          </article>
+
+          <article class="ind-card" data-cats="ai lwr">
+            <span class="ind-tag">ENTERPRISE SUPPORT</span>
+            <h3>Live Radar &amp; Self-Service Portal</h3>
+            <p>Experience Cloud LWR hub with embedded MIAW Agentforce chat and real-time visitor tracking.</p>
+          </article>
+
+          <article class="ind-card" data-cats="model">
+            <span class="ind-tag">LEAD MANAGEMENT</span>
+            <h3>Zero-Leak Sales Funnel &amp; Routing</h3>
+            <p>Omni-Channel assignment rules, strict role/sharing security, and clean standard-object pipelines.</p>
+          </article>
+
+          <article class="ind-card" data-cats="ai lwr">
+            <span class="ind-tag">RETAIL &amp; COMMERCE</span>
+            <h3>Order Lookup &amp; Return Concierge</h3>
+            <p>Service Agents connected to order records for instant status checks and guided escalations.</p>
+          </article>
+
+          <article class="ind-card" data-cats="ai">
+            <span class="ind-tag">INTERNAL OPS</span>
+            <h3>Employee Agents &amp; Slack Copilots</h3>
+            <p>Internal Agentforce assistants and Slack shortcuts that remove repetitive admin clicks.</p>
+          </article>
+
+          <article class="ind-card" data-cats="lwr model">
+            <span class="ind-tag">MULTI-INDUSTRY POCs</span>
+            <h3>Dynamic Visual LWC Dashboards</h3>
+            <p>Interactive maps, guided multi-step wizards, and high-trust client demo orgs shipped fast.</p>
+          </article>
+        </div>
+
+        <!-- 3-Column Real-World Engineering Operations Bar -->
+        <div class="ops-strip reveal">
+          <div class="ops-col">
+            <span class="ops-kicker">01 · ORG DEPLOYMENTS</span>
+            <strong>Dev → Dev &amp; Sandbox Releases</strong>
+            <p>Hands-on releases across orgs using <strong>Change Sets</strong>, <strong>VS Code UI</strong> retrieve/deploy extensions, and direct <strong>SF CLI</strong> commands.</p>
+          </div>
+
+          <div class="ops-col">
+            <span class="ops-kicker">02 · LIVE ESCALATION RESCUES</span>
+            <strong>Under-60-Minute Bug Fixes</strong>
+            <p>Stepped into unfamiliar production orgs with zero prior context, isolated root causes from raw logs, and shipped verified fixes before client calls.</p>
+          </div>
+
+          <div class="ops-col">
+            <span class="ops-kicker">03 · TEAM SCALE &amp; SECURITY</span>
+            <strong>Mentorship &amp; Platform Governance</strong>
+            <p>Trained teammates on Agentforce from scratch while enforcing clean Profiles, Permission Sets, Sharing Rules, and zero-code-first design.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         HANDOFF CTA — NEXT SHOWCASE & CONTACT
+         ========================================================= -->
+    <section class="handoff-section">
+      <div class="container">
+        <div class="handoff-card reveal">
+          <div class="handoff-left">
+            <span class="handoff-kicker">WANT TO DISCUSS AN ENTERPRISE ROLE OR ARCHITECTURE?</span>
+            <h2>Let's talk Salesforce, Agentforce, or Python.</h2>
+          </div>
+          <div class="handoff-actions">
+            <a href="mailto:sumersingh71531@gmail.com" class="btn-light-solid magnetic">
+              <span>Email Sumer</span>
+              <span class="arrow-wrap" aria-hidden="true">
+                <svg class="a-out" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+                <svg class="a-in" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+              </span>
+            </a>
+            <a href="washividia.html" class="btn-dark-ghost">Next: WashiVidia App →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       FOOTER
+       ========================================================= -->
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <span>© 2026 Sumer Singh · Enterprise Career Dossier</span>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="washividia.html">WashiVidia</a>
+        <a href="voicecraft.html">VoiceCraft</a>
+        <a href="college.html">College Archive</a>
+      </div>
+      <button type="button" class="back-top-btn" id="backToTop">Back to top ↑</button>
+    </div>
+  </footer>
+
+  <!-- Fullscreen Lightbox -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="lightbox-bg" id="lightboxBg"></div>
+    <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close preview">✕</button>
+    <div class="lightbox-inner">
+      <img id="lightboxImg" src="" alt="" />
+      <p id="lightboxCap"></p>
+    </div>
+  </div>
+
+  <script src="js/salesforce.js"></script>
+</body>
+</html>

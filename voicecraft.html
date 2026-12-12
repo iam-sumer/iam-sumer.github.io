@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Remus VoiceCraft — Offline Hindi, English &amp; Hinglish Audio Storyteller by Remus Studio</title>
+  <meta name="description" content="Download Remus VoiceCraft for Android 10+. Turn stories, articles, PDFs, Word docs, and subtitles into natural Hindi, English, and Hinglish audiobooks with adaptive Dark &amp; Light themes." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://YOUR-SITE-URL/voicecraft.html" />
+
+  <!-- Open Graph & Social Sharing -->
+  <meta property="og:title" content="Remus VoiceCraft — Offline Audio Storyteller for Android" />
+  <meta property="og:description" content="Convert text, URLs, PDFs, DOCX, and .SRT subtitles into natural Hindi, English, and Hinglish audiobooks. Free, ad-free, and built with adaptive Dark &amp; Light UI." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://YOUR-SITE-URL/voicecraft.html" />
+  <meta property="og:image" content="https://YOUR-SITE-URL/images/vc/vc-dash.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Remus VoiceCraft — Offline Audio Storyteller" />
+  <meta name="twitter:description" content="Natural Hindi, English &amp; Hinglish audiobooks right on Android. Adaptive Dark &amp; Light themes, 42-bar audio player, zero paywalls." />
+  <meta name="twitter:image" content="https://YOUR-SITE-URL/images/vc/vc-dash.jpg" />
+
+  <!-- Google Rich Results: SoftwareApplication Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Remus VoiceCraft",
+    "operatingSystem": "Android 10+",
+    "applicationCategory": "MultimediaApplication",
+    "softwareVersion": "1.0.0",
+    "description": "Offline-first hybrid Text-to-Speech Android storytelling app supporting Hindi, English, and Hinglish with custom local phonetic lexicons, multi-format ingestion, and adaptive Dark & Light themes.",
+    "screenshot": "https://YOUR-SITE-URL/images/vc/vc-dark/vc-front-dark.jpg",
+    "author": {
+      "@type": "Organization",
+      "name": "Remus Studio",
+      "url": "https://github.com/Remus715/RemusStudio"
+    },
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "downloadUrl": "https://github.com/Remus715/RemusStudio/releases"
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/voicecraft.css" />
+</head>
+<body>
+  <div class="scroll-ink" id="scrollInk" aria-hidden="true"></div>
+  <div class="ambient-light" aria-hidden="true">
+    <span class="orb orb-violet"></span>
+    <span class="orb orb-crimson"></span>
+  </div>
+
+  <!-- =========================================================
+       HEADER
+       ========================================================= -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <div class="brand-cluster">
+        <a href="index.html" class="back-pill" aria-label="Back to Portfolio Home">
+          <span aria-hidden="true">←</span> Home
+        </a>
+        <a href="#top" class="brand" aria-label="Remus VoiceCraft">
+          <span class="brand-mark">V</span>
+          <span class="brand-name">VoiceCraft</span>
+        </a>
+      </div>
+
+      <nav class="nav-links" id="navLinks" aria-label="VoiceCraft Sections">
+        <span class="nav-dot" id="navDot" aria-hidden="true"></span>
+        <a href="#studio">Live Audio</a>
+        <a href="#themes">8 Screens</a>
+        <a href="#phonetics">Hinglish Lab</a>
+        <a href="#craft">Architecture</a>
+      </nav>
+
+      <div class="header-right">
+        <span class="live-place">Ajmer <span id="istTime"></span></span>
+        <a href="https://github.com/Remus715/RemusStudio" target="_blank" rel="noopener noreferrer" class="icon-btn" aria-label="Remus Studio on GitHub" title="Remus Studio on GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55v-1.94c-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.16 1.18a10.9 10.9 0 0 1 5.76 0c2.19-1.49 3.16-1.18 3.16-1.18.62 1.59.23 2.76.11 3.05.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.66.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/>
+          </svg>
+        </a>
+        <a href="https://github.com/Remus715/RemusStudio/releases" target="_blank" rel="noopener noreferrer" class="btn-talk">Download APK</a>
+        <button type="button" class="menu-btn" id="menuBtn" aria-label="Menu" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-sheet" id="mobileSheet">
+      <a href="index.html">← Portfolio Home</a>
+      <a href="#studio">Live Real-Audio Studio</a>
+      <a href="#themes">8-Screen Dark &amp; Light Gallery</a>
+      <a href="#phonetics">Hinglish Phonetics &amp; Input Lab</a>
+      <a href="#craft">Hybrid Architecture</a>
+      <a href="https://github.com/Remus715/RemusStudio/tree/main/VoiceCraft-The-Audio-Storyteller/Version-1.0.0" target="_blank" rel="noopener noreferrer" class="sheet-cta">Download Free APK →</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- =========================================================
+         HERO — DUAL-POLARITY ACOUSTIC LAUNCH STAGE
+         ========================================================= -->
+    <section class="vc-hero" id="top">
+      <div class="container hero-grid">
+        <div class="hero-copy fade-rise" style="--d: 40ms;">
+          <div class="release-pill">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>REMUS STUDIO · v1.0.0 · ANDROID 10+</span>
+          </div>
+
+          <h1 class="vc-hero-title">
+            Every story deserves<br />
+            <span class="title-gradient">a natural voice.</span>
+          </h1>
+
+          <p class="vc-hero-lead">
+            Turn drafts, web articles, PDFs, Word docs, or subtitles into expressive
+            <strong>Hindi, English &amp; Hinglish</strong> audiobooks—crafted with adaptive Dark &amp; Light
+            themes, zero ads, and zero paid API keys.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#studio" class="btn-solid btn-violet magnetic">
+              <span>Hear Real App Audio</span>
+              <span class="arrow-wrap" aria-hidden="true">
+                <svg class="a-out" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+                <svg class="a-in" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+              </span>
+            </a>
+            <a href="https://github.com/Remus715/RemusStudio/tree/main/VoiceCraft-The-Audio-Storyteller/Version-1.0.0" target="_blank" rel="noopener noreferrer" class="link-editorial">Download free APK <span>↗</span></a>
+          </div>
+
+          <dl class="hero-metrics">
+            <div>
+              <dt>3 Languages</dt>
+              <dd>Hindi · English · Hinglish</dd>
+            </div>
+            <div>
+              <dt>2 Themes</dt>
+              <dd>Adaptive Dark &amp; Light</dd>
+            </div>
+            <div>
+              <dt>42-Bar</dt>
+              <dd>Built-In Audio Player</dd>
+            </div>
+            <div>
+              <dt>Zero</dt>
+              <dd>Ads or Paywalls</dd>
+            </div>
+          </dl>
+        </div>
+
+        <!-- Right: Sculpted Dual-Polarity Acoustic Phone Stage -->
+        <div class="hero-stage fade-rise" id="heroStage" data-lead="dark" style="--d: 140ms; --rx: 0deg; --ry: 0deg;">
+          <div class="hero-stage-glow" aria-hidden="true"></div>
+
+          <!-- Concentric Soundwave Ripples (React Live When Audio Plays) -->
+          <div class="acoustic-rings" id="heroRings" aria-hidden="true">
+            <span class="ac-ring ar-1"></span>
+            <span class="ac-ring ar-2"></span>
+            <span class="ac-ring ar-3"></span>
+          </div>
+
+          <!-- Dual Interactive Swappable Phones (Dark & Light) -->
+          <figure class="dual-phone dp-dark" id="heroDarkPhone" title="Click to focus or zoom">
+            <img
+              src="images/vc/vc-dark/vc-front-dark.jpg"
+              alt="Remus VoiceCraft Midnight Dark Theme"
+              width="1080"
+              height="2108"
+              loading="eager"
+              draggable="false"
+            />
+          </figure>
+
+          <figure class="dual-phone dp-light" id="heroLightPhone" title="Click to focus or zoom">
+            <img
+              src="images/vc/vc-light/vc-front-light.jpg"
+              alt="Remus VoiceCraft Daylight Light Theme"
+              width="1080"
+              height="2108"
+              loading="eager"
+              draggable="false"
+            />
+          </figure>
+
+          <!-- Top & Bottom Interactive Floating Controls -->
+          <div class="stage-chip sc-top">
+            <i aria-hidden="true"></i>
+            <span id="heroLeadLabel">Leading: <b>Midnight Dark</b></span>
+          </div>
+
+          <button type="button" class="flip-polarity-btn" id="heroFlipBtn">
+            <span aria-hidden="true">⇄</span> Flip Dark / Light
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 01 — FLAGSHIP REAL-AUDIO ACOUSTIC STUDIO (#studio)
+         ========================================================= -->
+    <section class="studio-section" id="studio">
+      <div class="container">
+        <div class="sec-head reveal">
+          <div>
+            <div class="section-eyebrow">
+              <span>01 · REAL APP OUTPUT</span>
+              <i>·</i>
+              <span>Unedited MP3s Generated by VoiceCraft</span>
+            </div>
+            <h2 class="sec-title">Don't just read about it. Listen.</h2>
+            <p class="sec-lead">
+              Every track below was rendered directly inside <strong>Remus VoiceCraft</strong>. Switch languages
+              mid-playback, click any word to jump straight to that moment, or drag across the 42-bar spectrum.
+            </p>
+          </div>
+
+          <div class="audio-proof-pill">
+            <span class="live-dot" aria-hidden="true"></span>
+            3 Real MP3 Samples Loaded
+          </div>
+        </div>
+
+        <!-- Flagship Dark Velvet Acoustic Console -->
+        <div class="flagship-deck reveal" id="vcAudioDeck" data-lang="hinglish">
+          <div class="deck-aura" aria-hidden="true"></div>
+
+          <!-- Top Row: Language Switcher + Speed Tuner + Loop -->
+          <div class="deck-topbar">
+            <div class="lang-tabs" id="vcLangTabs" role="tablist" aria-label="Select VoiceCraft audio language">
+              <button type="button" class="ltab active" role="tab" aria-selected="true" data-lang="hinglish">
+                <b>Hinglish</b> <span>hinglish.mp3</span>
+              </button>
+              <button type="button" class="ltab" role="tab" aria-selected="false" data-lang="hindi">
+                <b>हिन्दी · Hindi</b> <span>hindi.mp3</span>
+              </button>
+              <button type="button" class="ltab" role="tab" aria-selected="false" data-lang="english">
+                <b>English</b> <span>english.mp3</span>
+              </button>
+            </div>
+
+            <div class="deck-tuners">
+              <div class="speed-group" id="vcSpeedGroup" aria-label="Real playback speed">
+                <button type="button" class="spd-btn" data-spd="0.75">0.75×</button>
+                <button type="button" class="spd-btn" data-spd="0.85">0.85×</button>
+                <button type="button" class="spd-btn active" data-spd="1">1.0×</button>
+                <button type="button" class="spd-btn" data-spd="1.25">1.25×</button>
+                <button type="button" class="spd-btn" data-spd="1.5">1.5×</button>
+              </div>
+              <button type="button" class="loop-btn" id="vcLoopBtn" aria-pressed="false" title="Toggle loop">↻ Loop</button>
+            </div>
+          </div>
+
+          <!-- Center Stage: Radial Pulse + Word-Synced Interactive Karaoke -->
+          <div class="deck-center">
+            <div class="radial-meter" id="vcRadial" aria-hidden="true">
+              <span class="rad-ring rr-1"></span>
+              <span class="rad-ring rr-2"></span>
+              <span class="rad-core" id="vcRadCore">MP3</span>
+            </div>
+
+            <div class="script-stage">
+              <div class="script-head">
+                <span class="script-kicker" id="vcPersonaTag">ACOUSTIC NARRATIVE ENGINE · CLICK ANY WORD TO JUMP</span>
+                <span class="script-badge"><i aria-hidden="true"></i>Unedited App Export</span>
+              </div>
+              <p class="script-line" id="vcScriptLine" aria-live="polite"></p>
+            </div>
+          </div>
+
+          <!-- 42-Bar Click & Drag Scrubbing Spectrum -->
+          <div class="wave-panel">
+            <div class="vc-spectrum" id="vcSpectrum" role="slider" aria-label="Scrub audio playback" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" tabindex="0"></div>
+            <div class="wave-times">
+              <span id="vcTimeCur">0:00</span>
+              <span class="wave-hint">Click or drag anywhere across the 42 bars to scrub</span>
+              <span id="vcTimeDur">0:00</span>
+            </div>
+          </div>
+
+          <!-- Bottom Transport Bar -->
+          <div class="deck-transport">
+            <div class="transport-controls">
+              <button type="button" class="skip-btn" id="vcBack5" aria-label="Rewind 3 seconds">-3s</button>
+              <button type="button" class="play-main-btn" id="vcPlayBtn" aria-label="Play or pause VoiceCraft audio">
+                <span class="play-pulse" aria-hidden="true"></span>
+                <span id="vcPlayIcon">▶</span>
+                <span id="vcPlayLabel">Listen Live</span>
+              </button>
+              <button type="button" class="skip-btn" id="vcFwd5" aria-label="Forward 3 seconds">+3s</button>
+              <button type="button" class="mute-btn" id="vcMuteBtn" aria-label="Mute or unmute" title="Mute / Unmute">
+                <svg class="ic-on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+                <svg class="ic-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg>
+              </button>
+            </div>
+
+            <div class="transport-right">
+              <div class="track-info">
+                <strong id="vcVoiceName">Hinglish Storyteller · Smooth Phonetics</strong>
+                <span id="vcPlayStatus">Real MP3 Ready · Click any word to seek</span>
+              </div>
+              <a href="images/vc/audio/hinglish.mp3" download class="dl-sample-btn" id="vcDownloadSample">Save MP3 ↓</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 02 — 8-SCREEN DUAL-THEME CURTAIN GALLERY (#themes)
+         ========================================================= -->
+    <section class="themes-section" id="themes">
+      <div class="container">
+        <div class="sec-head reveal">
+          <div>
+            <div class="section-eyebrow ey-crimson">
+              <span>02 · ADAPTIVE DUAL-THEME CRAFT</span>
+              <i>·</i>
+              <span>All 8 Real Android Screens (4 Dark · 4 Light)</span>
+            </div>
+            <h2 class="sec-title">Midnight velvet or crisp daylight.</h2>
+            <p class="sec-lead">
+              Every screen in VoiceCraft is hand-tuned for both late-night storytelling and bright daytime reading.
+              Drag the curtain handle across any screen below—or tap any thumbnail in the 8-screen strip.
+            </p>
+          </div>
+        </div>
+
+        <div class="themes-grid reveal">
+          <!-- LEFT: Interactive Draggable Dark ↔ Light Curtain Phone -->
+          <div class="curtain-stage">
+            <div class="curtain-top">
+              <span class="curtain-badge" id="curtainIdx">PAIR 01 / 04</span>
+              <span class="curtain-hint">↔ Drag curtain across screen</span>
+            </div>
+
+            <div class="curtain-phone-wrap">
+              <div class="vc-phone-shell" id="vcCompareBox" style="--split: 50%;" role="slider" aria-label="Compare VoiceCraft Dark and Light Theme" aria-valuemin="6" aria-valuemax="94" aria-valuenow="50" tabindex="0">
+                <img
+                  id="vcLightImg"
+                  class="vc-layer"
+                  src="images/vc/vc-light/vc-front-light.jpg"
+                  alt="Remus VoiceCraft Light Theme"
+                  width="1080"
+                  height="2108"
+                  loading="lazy"
+                  draggable="false"
+                />
+
+                <div class="vc-layer-dark-clip">
+                  <img
+                    id="vcDarkImg"
+                    class="vc-layer"
+                    src="images/vc/vc-dark/vc-front-dark.jpg"
+                    alt="Remus VoiceCraft Dark Theme"
+                    width="1080"
+                    height="2108"
+                    loading="lazy"
+                    draggable="false"
+                  />
+                </div>
+
+                <!-- Bottom Corners: Leaves Top App Header 100% Clean -->
+                <span class="vc-theme-tag vc-tag-dark" aria-hidden="true">Dark</span>
+                <span class="vc-theme-tag vc-tag-light" aria-hidden="true">Light</span>
+
+                <div class="vc-divider" aria-hidden="true">
+                  <span class="vc-handle">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg>
+                  </span>
+                </div>
+              </div>
+            </div>
+
+            <div class="curtain-foot">
+              <div class="snap-group">
+                <button type="button" class="snap-btn" id="vcSnapDark">100% Dark</button>
+                <button type="button" class="snap-btn active" id="vcSnapSplit">50 / 50</button>
+                <button type="button" class="snap-btn" id="vcSnapLight">100% Light</button>
+              </div>
+              <button type="button" class="curtain-zoom" id="vcZoomBtn">Inspect Full Screen ↗</button>
+            </div>
+          </div>
+
+          <!-- RIGHT: 4 Interactive Screen Chapters + All-8 Mini Gallery -->
+          <div class="themes-right">
+            <div class="screen-chapters" id="vcChapterList" role="tablist" aria-label="Select VoiceCraft screen pair">
+              <button type="button" class="sc-card active" role="tab" aria-selected="true" data-pair="0">
+                <span class="sc-num">01 · STORY STUDIO</span>
+                <strong>Acoustic Narrative Workspace</strong>
+                <p>Drop text, URLs, or files, choose your voice persona &amp; cadence, and synthesize offline-ready MP3 chapters in one tap.</p>
+              </button>
+
+              <button type="button" class="sc-card" role="tab" aria-selected="false" data-pair="1">
+                <span class="sc-num">02 · AUDIO LIBRARY</span>
+                <strong>42-Bar Waveform Player &amp; Vault</strong>
+                <p>Organize generated chapters, scrub through saved audiobooks visually, and listen offline without burning mobile data.</p>
+              </button>
+
+              <button type="button" class="sc-card" role="tab" aria-selected="false" data-pair="2">
+                <span class="sc-num">03 · SETTINGS &amp; MATRIX</span>
+                <strong>Theme Sync, Lexicons &amp; Controls</strong>
+                <p>Switch Dark/Light themes smoothly, manage local voice packs, tune narration speed, and keep storage tidy.</p>
+              </button>
+
+              <button type="button" class="sc-card" role="tab" aria-selected="false" data-pair="3">
+                <span class="sc-num">04 · LAUNCH IDENTITY</span>
+                <strong>Instant Zero-Ad Welcome</strong>
+                <p>Clean adaptive launch screen engineered to match your phone's theme immediately—no splash ads, no sign-in walls.</p>
+              </button>
+            </div>
+
+            <!-- All 8 Real Screens Thumbnail Filmstrip (Click any to Zoom) -->
+            <div class="filmstrip-card">
+              <div class="filmstrip-head">
+                <span class="film-kicker">ALL 8 PRODUCTION SCREENS</span>
+                <span class="film-hint">Tap any screen to zoom full-size</span>
+              </div>
+              <div class="filmstrip-grid">
+                <button type="button" class="film-thumb" data-zoom="images/vc/vc-dark/vc-front-dark.jpg" data-cap="Story Studio — Midnight Dark"><img src="images/vc/vc-dark/vc-front-dark.jpg" alt="Studio Dark" loading="lazy" /><span>Studio · D</span></button>
+                <button type="button" class="film-thumb" data-zoom="images/vc/vc-light/vc-front-light.jpg" data-cap="Story Studio — Daylight Light"><img src="images/vc/vc-light/vc-front-light.jpg" alt="Studio Light" loading="lazy" /><span>Studio · L</span></button>
+                <button type="button" class="film-thumb" data-zoom="images/vc/vc-dark/vc-library-dark.jpg" data-cap="Audio Library — Midnight Dark"><img src="images/vc/vc-dark/vc-library-dark.jpg" alt="Library Dark" loading="lazy" /><span>Library · D</span></button>
+                <button type="button" class="film-thumb" data-zoom="images/vc/vc-light/vc-library-light.jpg" data-cap="Audio Library — Daylight Light"><img src="images/vc/vc-light/vc-library-light.jpg" alt="Library Light" loading="lazy" /><span>Library · L</span></button>
+                <button type="button" class="film-thumb" data-zoom="images/vc/vc-dark/vc-setting-dark.jpg" data-cap="Settings — Midnight Dark"><img src="images/vc/vc-dark/vc-setting-dark.jpg" alt="Settings Dark" loading="lazy" /><span>Settings · D</span></button>
+                <button type="button" class="film-thumb" data-zoom="images/vc/vc-light/vc-setting-light.jpg" data-cap="Settings — Daylight Light"><img src="images/vc/vc-light/vc-setting-light.jpg" alt="Settings Light" loading="lazy" /><span>Settings · L</span></button>
+                <button type="button" class="film-thumb" data-zoom="images/vc/vc-dark/vc-splash-dark.jpg" data-cap="Launch Splash — Midnight Dark"><img src="images/vc/vc-dark/vc-splash-dark.jpg" alt="Splash Dark" loading="lazy" /><span>Splash · D</span></button>
+                <button type="button" class="film-thumb" data-zoom="images/vc/vc-light/vc-splash-light.jpg" data-cap="Launch Splash — Daylight Light"><img src="images/vc/vc-light/vc-splash-light.jpg" alt="Splash Light" loading="lazy" /><span>Splash · L</span></button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 03 — INTERACTIVE HINGLISH & INPUT PIPELINE LAB (#phonetics)
+         ========================================================= -->
+    <section class="lab-section" id="phonetics">
+      <div class="container">
+        <div class="sec-head reveal">
+          <div>
+            <div class="section-eyebrow">
+              <span>03 · WHY IT SOUNDS NATURAL</span>
+              <i>·</i>
+              <span>Offline Phonetic Lexicons &amp; Multi-Format Ingestion</span>
+            </div>
+            <h2 class="sec-title">Built for how India actually writes.</h2>
+            <p class="sec-lead">
+              Standard TTS engines choke on Romanized Hinglish—spelling out words awkwardly in English accents.
+              VoiceCraft pairs custom on-device phonetic lexicons with multi-format document ingestion so every line flows naturally.
+            </p>
+          </div>
+        </div>
+
+        <div class="lab-grid reveal">
+          <!-- LAB A: INTERACTIVE HINGLISH PHONETIC MORPH -->
+          <article class="lab-card lab-phonetic">
+            <div class="lab-head">
+              <div>
+                <span class="lab-kicker">OFFLINE PHONETIC ENGINE</span>
+                <h3>Hinglish → Natural Spoken Hindi</h3>
+              </div>
+              <span class="lab-pill">Custom SQLite Lexicons</span>
+            </div>
+
+            <div class="preset-bar" id="phonPresets" role="tablist" aria-label="Choose Hinglish phrase">
+              <button type="button" class="ph-btn active" role="tab" aria-selected="true" data-ph="0">Late-Night Story</button>
+              <button type="button" class="ph-btn" role="tab" aria-selected="false" data-ph="1">Evening Chai</button>
+              <button type="button" class="ph-btn" role="tab" aria-selected="false" data-ph="2">Exam Notes</button>
+            </div>
+
+            <!-- Live Word-by-Word Mapping Preview -->
+            <div class="phon-box">
+              <div class="phon-row">
+                <span class="phon-tag">YOU TYPE (HINGLISH)</span>
+                <p class="phon-raw" id="phonRaw">"Raat ke barah baje the, jab usne apna purana notebook khola..."</p>
+              </div>
+
+              <div class="phon-tokens" id="phonTokens" aria-label="Word-by-word phonetic resolution"></div>
+
+              <div class="phon-row phon-out-row">
+                <span class="phon-tag phon-tag-out">VOICECRAFT SPEAKS</span>
+                <p class="phon-deva" id="phonDeva">रात के बारह बजे थे, जब उसने अपना पुराना नोटबुक खोला...</p>
+              </div>
+            </div>
+
+            <p class="lab-foot-note">
+              Keeps genuine English words (like <em>notebook</em>, <em>chapter</em>, <em>exam</em>) natural while converting Hindi words seamlessly on-device.
+            </p>
+          </article>
+
+          <!-- LAB B: DROP-ANYTHING-IN DOCUMENT PIPELINE -->
+          <article class="lab-card lab-ingest">
+            <div class="lab-head">
+              <div>
+                <span class="lab-kicker kicker-light">MULTI-FORMAT STUDIO</span>
+                <h3>Drop Any Format → Offline Audiobook</h3>
+              </div>
+              <button type="button" class="sim-run-btn" id="ingestRunBtn">▶ Convert Sample</button>
+            </div>
+
+            <div class="format-grid" id="formatTabs" role="tablist" aria-label="Choose input source">
+              <button type="button" class="fmt-card active" role="tab" aria-selected="true" data-fmt="text">
+                <strong>Text &amp; Drafts</strong>
+                <span>Stories &amp; notes</span>
+              </button>
+              <button type="button" class="fmt-card" role="tab" aria-selected="false" data-fmt="url">
+                <strong>Web Article</strong>
+                <span>Clean URL reader</span>
+              </button>
+              <button type="button" class="fmt-card" role="tab" aria-selected="false" data-fmt="doc">
+                <strong>PDF &amp; DOCX</strong>
+                <span>Books &amp; study</span>
+              </button>
+              <button type="button" class="fmt-card" role="tab" aria-selected="false" data-fmt="srt">
+                <strong>Subtitles .SRT</strong>
+                <span>Timed narration</span>
+              </button>
+            </div>
+
+            <!-- Animated 3-Step Conversion Pipeline -->
+            <div class="ingest-pipe" id="ingestPipe">
+              <div class="ip-step is-done" data-ip="0">
+                <span>01</span>
+                <div><strong id="ip1Title">Clean Story Input</strong><small id="ip1Sub">Splits paragraphs cleanly into chapters</small></div>
+              </div>
+              <div class="ip-step is-done" data-ip="1">
+                <span>02</span>
+                <div><strong id="ip2Title">Language &amp; Lexicon Pass</strong><small id="ip2Sub">Auto-detects Hindi, English &amp; Hinglish mix</small></div>
+              </div>
+              <div class="ip-step is-done" data-ip="2">
+                <span>03</span>
+                <div><strong id="ip3Title">MP3 Saved to Library</strong><small id="ip3Sub">Ready for offline 42-bar waveform playback</small></div>
+              </div>
+            </div>
+
+            <div class="ingest-receipt" id="ingestReceipt">
+              <span class="rec-dot" aria-hidden="true"></span>
+              <strong id="ingestOutFile">Chapter_01_Midnight_Draft.mp3</strong>
+              <span class="rec-meta" id="ingestOutMeta">Offline Vault ✓</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 04 — ACOUSTIC ARCHITECTURE & BANNER (#craft)
+         ========================================================= -->
+    <section class="craft-section" id="craft">
+      <div class="container">
+        <div class="craft-grid reveal">
+          <!-- Left: Framed VoiceCraft Dashboard Banner -->
+          <div class="craft-visual">
+            <figure class="dash-card">
+              <img
+                src="images/vc/vc-dash.jpg"
+                alt="Remus VoiceCraft Acoustic Narrative Engine Dashboard"
+                width="1080"
+                height="599"
+                loading="lazy"
+                class="zoomable"
+                data-caption="Remus VoiceCraft — Acoustic Narrative Engine by Remus Studio"
+              />
+              <button type="button" class="dash-zoom" id="dashZoomBtn">Zoom ↗</button>
+            </figure>
+
+            <div class="craft-stack-strip">
+              <span>Flutter &amp; Dart UI</span>
+              <span>Python via Chaquopy</span>
+              <span>Custom SQLite Lexicons</span>
+              <span>Local Audio Synthesis</span>
+            </div>
+          </div>
+
+          <!-- Right: 4 Product Guarantees -->
+          <div class="craft-copy">
+            <div class="section-eyebrow ey-crimson">
+              <span>04 · UNDER THE HOOD</span>
+              <i>·</i>
+              <span>Hybrid Flutter + Python Architecture</span>
+            </div>
+            <h2 class="sec-title">Engineered for writers, readers &amp; late-night listeners.</h2>
+
+            <div class="craft-pillars">
+              <div class="cp-item">
+                <strong>Custom On-Device Lexicons</strong>
+                <p>Dedicated local lookup databases (<code>hinglish_words.db</code>, <code>english_words.db</code>, <code>packs.db</code>) resolve tricky spellings offline before synthesis.</p>
+              </div>
+              <div class="cp-item">
+                <strong>Zero Paid APIs, Zero Subscriptions</strong>
+                <p>Built from day one so anyone can turn long stories or study notes into audio without monthly voice-character paywalls.</p>
+              </div>
+              <div class="cp-item">
+                <strong>Flutter Smoothness + Python Power</strong>
+                <p>Combines crisp 60fps Dart UI transitions with Python text-processing and phonetic intelligence running inside a single Android APK.</p>
+              </div>
+              <div class="cp-item">
+                <strong>Private By Architecture</strong>
+                <p>Your drafts, personal stories, and generated MP3 library stay on your own device—zero accounts, zero ad SDKs, zero tracking.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 05 — DOWNLOAD & NEXT SHOWCASE CTA
+         ========================================================= -->
+    <section class="download-section" id="download">
+      <div class="container">
+        <div class="download-card reveal">
+          <div class="dl-glow" aria-hidden="true"></div>
+          <div class="dl-grid">
+            <div>
+              <span class="dl-kicker">FREE &amp; OPEN SOURCE · ANDROID 10+</span>
+              <h2>Give your stories a voice.</h2>
+              <p>Download Remus VoiceCraft v1.0.0 directly from GitHub Releases—install in seconds and start listening offline.</p>
+              <div class="dl-actions">
+                <a href="https://github.com/Remus715/RemusStudio/blob/main/VoiceCraft-The-Audio-Storyteller/Version-1.0.0/voicecraft-v1.0.0.apk" target="_blank" rel="noopener noreferrer" class="btn-light-solid magnetic">
+                  <span>Download VoiceCraft APK</span>
+                  <span class="arrow-wrap" aria-hidden="true">
+                    <svg class="a-out" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+                    <svg class="a-in" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+                  </span>
+                </a>
+                <a href="college.html" class="btn-dark-ghost">Next: College Archive →</a>
+              </div>
+            </div>
+
+            <ol class="install-steps">
+              <li><span>01</span><div><strong>Download APK</strong><small>Grab v1.0.0 from Remus Studio Releases</small></div></li>
+              <li><span>02</span><div><strong>Paste or Pick a File</strong><small>Text, web article, PDF, DOCX, or .SRT</small></div></li>
+              <li><span>03</span><div><strong>Listen Offline</strong><small>Hindi, English &amp; Hinglish in Dark or Light UI</small></div></li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       FOOTER
+       ========================================================= -->
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <span>© 2026 Sumer Singh · Remus Studio · Remus VoiceCraft</span>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="salesforce.html">Salesforce Career</a>
+        <a href="washividia.html">WashiVidia</a>
+        <a href="college.html">College Archive</a>
+      </div>
+      <button type="button" class="back-top-btn" id="backToTop">Back to top ↑</button>
+    </div>
+  </footer>
+
+  <!-- Fullscreen Lightbox -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="lightbox-bg" id="lightboxBg"></div>
+    <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close preview">✕</button>
+    <div class="lightbox-inner">
+      <img id="lightboxImg" src="" alt="" />
+      <p id="lightboxCap"></p>
+    </div>
+  </div>
+
+  <script src="js/voicecraft.js"></script>
+</body>
+</html>
