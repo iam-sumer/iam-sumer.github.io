@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://remus715.github.io/sitemap.xml
+Sitemap: https://iam-sumer.github.io/sitemap.xml
